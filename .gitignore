@@ -1,0 +1,42 @@
+# Python related
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+env/
+ENV/
+myenv/
+
+# Environment variables
+.env
+
+# Output folders
+OP/
+OUTPUT/
+extracted/
+latex-output/
+paper.md
+
+# Milvus, Minio storage
+volumes/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Streamlit runtime logs
+streamlit.log
+streamlit_err.log
+
+# Claude Code local session config
+.claude/
+
+# LaTeX output files
+*.aux
+*.log
+*.out
+*.toc
+*.pdf
